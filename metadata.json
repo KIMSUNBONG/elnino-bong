@@ -1,0 +1,6 @@
+{
+  "name": "엘니뇨 시뮬레이션 | 고등학교 지구과학",
+  "description": "평상시와 엘니뇨 시기 적도 태평양의 무역풍, 표층 수온 분포, 수온약층 기울기 변화를 탐구하는 고등학교 지구과학 수업용 개념 모형 시뮬레이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
